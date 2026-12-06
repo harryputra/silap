@@ -1,0 +1,23 @@
+/* Gaya wireframe: hitam-putih, kotak bergaris, tanpa warna merek */
+body { margin: 0; font-family: Arial, sans-serif; color: #333; background: #fff; }
+.wf { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.kotak { border: 2px solid #555; background: #f2f2f2; padding: 12px; margin-bottom: 12px; }
+.nav { display: flex; justify-content: space-between; align-items: center; }
+.nav span { border: 1px dashed #777; padding: 4px 10px; margin-left: 6px; font-size: 14px; }
+.gambar { background: repeating-linear-gradient(45deg, #ddd, #ddd 10px, #eee 10px, #eee 20px); }
+.besar { font-size: 26px; font-weight: bold; }
+.garis { height: 12px; background: #ccc; margin: 8px 0; }
+.pendek { width: 60%; }
+.tombol { display: inline-block; border: 2px solid #333; padding: 6px 16px; margin: 6px 6px 0 0; background: #fff; font-weight: bold; }
+.tombol.gelap { background: #555; color: #fff; }
+.tiga { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.lingkar { width: 32px; height: 32px; border-radius: 50%; border: 2px solid #555; text-align: center; line-height: 30px; }
+.isian { border: 2px solid #777; background: #fff; height: 32px; margin: 4px 0 12px; }
+.isian.tinggi { height: 80px; }
+.label { font-size: 14px; font-weight: bold; }
+.sempit { max-width: 480px; margin: 0 auto; }
+table { width: 100%; border-collapse: collapse; }
+td, th { border: 1px solid #777; padding: 6px; font-size: 13px; text-align: left; }
+th { background: #ddd; }
+.catatan { font-size: 12px; color: #a00; font-style: italic; }
+.judul-wf { font-size: 12px; color: #777; margin-bottom: 6px; }
